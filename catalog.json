@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:20:33.513Z",
+  "generatedAt": "2026-12-03T20:22:19.382Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -109,6 +109,35 @@
           "sha256": "bc5392cce7a6051ca0f24e001d676c6635828616b8f21e7c029a72692feeabe2",
           "kind": "pages-zip",
           "firstPage": 557,
+          "lastPage": 604
+        }
+      ]
+    },
+    {
+      "id": "mushaf-qatar",
+      "name": "Mushaf Qatar (15 Lines)",
+      "dataVersion": "mushaf-qatar-1080-v1",
+      "pageCount": 604,
+      "linesPerPage": 15,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 37444640,
+      "script": "uthmani",
+      "files": [
+        {
+          "path": "packs/mushaf-qatar/coords.db",
+          "bytes": 2711552,
+          "sha256": "f67ee601703492fa00e40768c7943204abba3c963a0033527f943fd4163db490",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/mushaf-qatar/pages-1.zip",
+          "bytes": 34733088,
+          "sha256": "90d57c64a1ddb45a23339feff2e1a9608fe636b006c44f701f2ffdbd21ba96a3",
+          "kind": "pages-zip",
+          "firstPage": 1,
           "lastPage": 604
         }
       ]
