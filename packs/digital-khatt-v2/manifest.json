@@ -1,0 +1,39 @@
+{
+  "id": "digital-khatt-v2",
+  "name": "Digital Khatt Madinah (15 Lines)",
+  "dataVersion": "digital-khatt-v2-1080-v1",
+  "pageCount": 604,
+  "linesPerPage": 15,
+  "width": 1080,
+  "height": 1768,
+  "aspectRatio": 0.6108122891785943,
+  "coordScale": 10000,
+  "totalBytes": 47375654,
+  "script": "uthmani",
+  "files": [
+    {
+      "path": "packs/digital-khatt-v2/coords.db",
+      "bytes": 2711552,
+      "sha256": "4f4e155407f2d81801982e48023da8fa944ecd367bce3337e56028d15c116609",
+      "kind": "coords"
+    },
+    {
+      "path": "packs/digital-khatt-v2/pages-1.zip",
+      "bytes": 39808800,
+      "sha256": "a538265d090622ec5364f9664c6d8188149b9891325bfca075c5548c13541e4c",
+      "kind": "pages-zip",
+      "firstPage": 1,
+      "lastPage": 556
+    },
+    {
+      "path": "packs/digital-khatt-v2/pages-2.zip",
+      "bytes": 4855302,
+      "sha256": "bc5392cce7a6051ca0f24e001d676c6635828616b8f21e7c029a72692feeabe2",
+      "kind": "pages-zip",
+      "firstPage": 557,
+      "lastPage": 604
+    }
+  ],
+  "regionStyle": "Madinah (1421H layout, modern digital calligraphy)",
+  "fontFamily": "DigitalKhattV2 OpenType (CFF2)"
+}
