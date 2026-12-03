@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:15:51.047Z",
+  "generatedAt": "2026-12-03T20:18:33.554Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -43,6 +43,35 @@
           "sha256": "bcd5335856726edc0b1b41e6ddbefb69b0dc81001acdf74c197da25d4bd0ae41",
           "kind": "pages-zip",
           "firstPage": 441,
+          "lastPage": 604
+        }
+      ]
+    },
+    {
+      "id": "qpc-v1",
+      "name": "Madinah 1405H Classic (KFGQPC V1)",
+      "dataVersion": "qpc-v1-1080-v1",
+      "pageCount": 604,
+      "linesPerPage": 15,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 41848434,
+      "script": "uthmani",
+      "files": [
+        {
+          "path": "packs/qpc-v1/coords.db",
+          "bytes": 2711552,
+          "sha256": "db677cad1987a017ec29b82ef26f3290534d0b5f69e0c76fc183980cfa50e112",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/qpc-v1/pages-1.zip",
+          "bytes": 39136882,
+          "sha256": "20abad3b9dd604ff519dc26b9a08e8b7a15e384ec1158282bbc305a16e0a73bc",
+          "kind": "pages-zip",
+          "firstPage": 1,
           "lastPage": 604
         }
       ]

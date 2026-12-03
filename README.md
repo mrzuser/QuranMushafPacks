@@ -7,6 +7,7 @@ Offline-ready printed Quran Mushaf page packs with normalized word and ayah coor
 | Pack ID | Name | Pages | Lines/Page | Script | Typography / Font | Total Size |
 |---|---|---:|---:|---|---|---:|
 | `qpc-v4-tajweed` | Madinah 1441H Tajweed (KFGQPC V4) | 604 | 15 | uthmani | QPC V4 Tajweed COLR/CPAL glyph fonts | 107.9 MB |
+| `qpc-v1` | Madinah 1405H Classic (KFGQPC V1) | 604 | 15 | uthmani | QPC V1 glyph-code per-page fonts | 39.9 MB |
 
 ## Repository Structure
 
