@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:26:39.431Z",
+  "generatedAt": "2026-12-03T20:28:45.404Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -205,6 +205,43 @@
           "kind": "pages-zip",
           "firstPage": 1,
           "lastPage": 610
+        }
+      ]
+    },
+    {
+      "id": "indopak-13-qudratullah",
+      "name": "IndoPak Qudratullah (13 Lines)",
+      "dataVersion": "indopak-13-qudratullah-1080-v1",
+      "pageCount": 849,
+      "linesPerPage": 13,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 44465657,
+      "script": "indopak",
+      "files": [
+        {
+          "path": "packs/indopak-13-qudratullah/coords.db",
+          "bytes": 2719744,
+          "sha256": "b98d0057377c2e6dbe58ca5c0b9e19930498fbb9883021ce63f9917d9260ad34",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/indopak-13-qudratullah/pages-1.zip",
+          "bytes": 39798286,
+          "sha256": "45ae857f4bb9c211f6ea8cc57b49a77e40e17264e12ace1ae0abbc9881fa5e63",
+          "kind": "pages-zip",
+          "firstPage": 1,
+          "lastPage": 821
+        },
+        {
+          "path": "packs/indopak-13-qudratullah/pages-2.zip",
+          "bytes": 1947627,
+          "sha256": "a543922789c336843c8564d638193383ae2bd8da6ca339a00480a8cc79652166",
+          "kind": "pages-zip",
+          "firstPage": 822,
+          "lastPage": 849
         }
       ]
     }
