@@ -11,6 +11,7 @@ Offline-ready printed Quran Mushaf page packs with normalized word and ayah coor
 | `digital-khatt-v2` | Digital Khatt Madinah (15 Lines) | 604 | 15 | uthmani | DigitalKhattV2 OpenType (CFF2) | 45.2 MB |
 | `mushaf-qatar` | Mushaf Qatar (15 Lines) | 604 | 15 | uthmani | UthmanicHafs V22 (KFGQPC Hafs) | 35.7 MB |
 | `ligature-svg` | Calligraphic Vector Mushaf (Madinah 15L) | 604 | 15 | uthmani | Handcrafted ligature-based vector calligraphy SVGs | 47.9 MB |
+| `indopak-15` | IndoPak Qudratullah (15 Lines) | 610 | 15 | indopak | IndoPak Nastaleeq | 36.9 MB |
 
 ## Repository Structure
 

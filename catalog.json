@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:24:55.306Z",
+  "generatedAt": "2026-12-03T20:26:39.431Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -176,6 +176,35 @@
           "kind": "pages-zip",
           "firstPage": 508,
           "lastPage": 604
+        }
+      ]
+    },
+    {
+      "id": "indopak-15",
+      "name": "IndoPak Qudratullah (15 Lines)",
+      "dataVersion": "indopak-15-1080-v1",
+      "pageCount": 610,
+      "linesPerPage": 15,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 38654148,
+      "script": "indopak",
+      "files": [
+        {
+          "path": "packs/indopak-15/coords.db",
+          "bytes": 2711552,
+          "sha256": "49639780f20dbabcda9e7d60679793444cea076196d64517c40990047e8fb221",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/indopak-15/pages-1.zip",
+          "bytes": 35942596,
+          "sha256": "e9eb1ba6a4da3e19f605926309577a647ddc4c53f396db9d3494ef5b31dbdb91",
+          "kind": "pages-zip",
+          "firstPage": 1,
+          "lastPage": 610
         }
       ]
     }
