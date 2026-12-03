@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:28:45.404Z",
+  "generatedAt": "2026-12-03T20:31:15.349Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -242,6 +242,43 @@
           "kind": "pages-zip",
           "firstPage": 822,
           "lastPage": 849
+        }
+      ]
+    },
+    {
+      "id": "indopak-13-taj",
+      "name": "IndoPak Taj Company (13 Lines)",
+      "dataVersion": "indopak-13-taj-1080-v1",
+      "pageCount": 847,
+      "linesPerPage": 13,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 44491923,
+      "script": "indopak",
+      "files": [
+        {
+          "path": "packs/indopak-13-taj/coords.db",
+          "bytes": 2719744,
+          "sha256": "c46eb845deff583fb642543320a0ee1fc7fb4715732e4883dce0774f9e9b7d68",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/indopak-13-taj/pages-1.zip",
+          "bytes": 39785318,
+          "sha256": "e86479bb6ba1228bc6d90e3ce078127e607b45942d3791866c41f491021f6d29",
+          "kind": "pages-zip",
+          "firstPage": 1,
+          "lastPage": 820
+        },
+        {
+          "path": "packs/indopak-13-taj/pages-2.zip",
+          "bytes": 1986861,
+          "sha256": "227aee7aff50464554070ef08767bbfaba3983dc45925eeccd3afacfd5f60962",
+          "kind": "pages-zip",
+          "firstPage": 821,
+          "lastPage": 847
         }
       ]
     }
