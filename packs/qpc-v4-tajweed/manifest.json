@@ -1,0 +1,47 @@
+{
+  "id": "qpc-v4-tajweed",
+  "name": "Madinah 1441H Tajweed (KFGQPC V4)",
+  "dataVersion": "qpc-v4-tajweed-1080-v1",
+  "pageCount": 604,
+  "linesPerPage": 15,
+  "width": 1080,
+  "height": 1768,
+  "aspectRatio": 0.6108122891785943,
+  "coordScale": 10000,
+  "totalBytes": 113193233,
+  "script": "uthmani",
+  "files": [
+    {
+      "path": "packs/qpc-v4-tajweed/coords.db",
+      "bytes": 2711552,
+      "sha256": "72cb876c50f5683f4157f55b1bedca5891987f930c46be275f6348e40fccf1fb",
+      "kind": "coords"
+    },
+    {
+      "path": "packs/qpc-v4-tajweed/pages-1.zip",
+      "bytes": 39715129,
+      "sha256": "e217e46e23111f06a2b13f5cdec6934907ef4109a5827a3cca10e67d444b20e0",
+      "kind": "pages-zip",
+      "firstPage": 1,
+      "lastPage": 222
+    },
+    {
+      "path": "packs/qpc-v4-tajweed/pages-2.zip",
+      "bytes": 39771706,
+      "sha256": "f6db9f8ecfc658510a11da11436897c9cbc1011ce696b63e8d906970114dfc94",
+      "kind": "pages-zip",
+      "firstPage": 223,
+      "lastPage": 440
+    },
+    {
+      "path": "packs/qpc-v4-tajweed/pages-3.zip",
+      "bytes": 30994846,
+      "sha256": "bcd5335856726edc0b1b41e6ddbefb69b0dc81001acdf74c197da25d4bd0ae41",
+      "kind": "pages-zip",
+      "firstPage": 441,
+      "lastPage": 604
+    }
+  ],
+  "regionStyle": "Madinah (KFGQPC 1441H print)",
+  "fontFamily": "QPC V4 Tajweed COLR/CPAL glyph fonts"
+}
