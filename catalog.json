@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:22:19.382Z",
+  "generatedAt": "2026-12-03T20:24:55.306Z",
   "packs": [
     {
       "id": "qpc-v4-tajweed",
@@ -138,6 +138,43 @@
           "sha256": "90d57c64a1ddb45a23339feff2e1a9608fe636b006c44f701f2ffdbd21ba96a3",
           "kind": "pages-zip",
           "firstPage": 1,
+          "lastPage": 604
+        }
+      ]
+    },
+    {
+      "id": "ligature-svg",
+      "name": "Calligraphic Vector Mushaf (Madinah 15L)",
+      "dataVersion": "ligature-svg-1080-v1",
+      "pageCount": 604,
+      "linesPerPage": 15,
+      "width": 1080,
+      "height": 1768,
+      "aspectRatio": 0.6108122891785943,
+      "coordScale": 10000,
+      "totalBytes": 50219528,
+      "script": "uthmani",
+      "files": [
+        {
+          "path": "packs/ligature-svg/coords.db",
+          "bytes": 2711552,
+          "sha256": "df72086ca74411743dbff4e7db36d2b1551c0f384d4318e8b1cce84553343c74",
+          "kind": "coords"
+        },
+        {
+          "path": "packs/ligature-svg/pages-1.zip",
+          "bytes": 39745436,
+          "sha256": "0a87446e2a5f50b83fa524980cfdfe9e4bb837479b2dbb2fb2211fd692b0b72a",
+          "kind": "pages-zip",
+          "firstPage": 1,
+          "lastPage": 507
+        },
+        {
+          "path": "packs/ligature-svg/pages-2.zip",
+          "bytes": 7762540,
+          "sha256": "b375653d280cb64b5d5d48b6a7d8613a7835805eae7c6f92a83a745ff8968d83",
+          "kind": "pages-zip",
+          "firstPage": 508,
           "lastPage": 604
         }
       ]
